@@ -4,4 +4,4 @@ title: "关于"
 
 程序员，记录分享。
 
-更多内容请访问英文博客：<https://ricli.tech>
+本站为早期 Hugo 归档站点，全部历史文章及最新内容均已迁移至主站：<https://ricli.tech>

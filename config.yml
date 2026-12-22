@@ -1,15 +1,19 @@
 baseURL: "https://blog.ricli.tech/"
 title: 怠惰
-paginate: 5
 theme: PaperMod
 defaultContentLanguage: zh
+
+pagination:
+    pagerSize: 5
 
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
 buildExpired: false
 
-googleAnalytics: G-5QM3SN9909
+services:
+    googleAnalytics:
+        ID: G-5QM3SN9909
 
 minify:
     disableXML: true
@@ -22,7 +26,7 @@ params:
     keywords: [Blog, Hugo, PaperMod]
     author: Ric
     # author: ["Me", "You"] # multiple authors
-    images: ["https://pbs.twimg.com/profile_images/777912200048496640/69XpxZTW_400x400.jpg"]
+    images: ["/img/486.jpeg"]
     DateFormat: "2006-01-02"
     defaultTheme: auto # dark, light
     disableThemeToggle: false
@@ -31,11 +35,10 @@ params:
     ShowShareButtons: false
     ShowPostNavLinks: true
     ShowBreadCrumbs: true
-    ShowCodeCopyButtons: false
+    ShowCodeCopyButtons: true
     disableSpecial1stPost: false
     disableScrollToTop: false
-    comments:
-        enabled: true
+    comments: true
     hidemeta: false
     hideSummary: false
     showtoc: false
@@ -45,10 +48,6 @@ params:
         # disableHLJS: true # to disable highlight.js
         # disableFingerprinting: true
         favicon: "/img/favicon.ico"
-        favicon16x16: "<link / abs url>"
-        favicon32x32: "<link / abs url>"
-        apple_touch_icon: "<link / abs url>"
-        safari_pinned_tab: "<link / abs url>"
 
     label:
         text: "主页"
@@ -59,12 +58,14 @@ params:
     profileMode:
         enabled: true # needs to be explicitly set
         title: 怠惰
-        subtitle: "你很怠惰呢"
-        imageUrl: "https://pbs.twimg.com/profile_images/777912200048496640/69XpxZTW_400x400.jpg"
+        subtitle: "你很怠惰呢（新文章已迁移至 ricli.tech）"
+        imageUrl: "/img/486.jpeg"
         imageWidth: 120
         imageHeight: 120
         imageTitle: me
         buttons:
+            - name: 新主站 (ricli.tech)
+              url: "https://ricli.tech/"
             - name: 文章
               url: posts
             - name: 标签
@@ -77,19 +78,9 @@ params:
 
     socialIcons:
         - name: twitter
-          url: "https://twitter.com/ricardomlee"
-        # - name: stackoverflow
-        #   url: "https://stackoverflow.com"
+          url: "https://x.com/ric_m_li"
         - name: github
           url: "https://github.com/ricardomlee"
-
-    analytics:
-        google:
-            SiteVerificationTag: "XYZabc"
-        bing:
-            SiteVerificationTag: "XYZabc"
-        yandex:
-            SiteVerificationTag: "XYZabc"
 
     cover:
         hidden: true # hide everywhere but not in structured data
